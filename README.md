@@ -1,6 +1,6 @@
 # Agent Skills
 
-12 third-party skills I use for engineering, design, security, analytics, and communication.
+13 third-party skills I use for engineering, design, security, analytics, and communication.
 
 ## Install
 
@@ -10,16 +10,10 @@ Pick skills and agents interactively with [skills.sh](https://skills.sh/).
 npx skills add luismtns/skills
 ```
 
-Install all 12 globally for Codex, Claude Code, and Cursor.
+Install all 13 globally for Codex, Claude Code, and Cursor.
 
 ```sh
 npx skills add luismtns/skills -g --skill '*' -a codex claude-code cursor --copy -y
-```
-
-For the full set of 13, install [technical-writing](https://skills.sh/frappe/skills/technical-writing) directly from Frappe.
-
-```sh
-npx skills add frappe/skills -g --skill technical-writing -a codex claude-code cursor --copy -y
 ```
 
 ## Skills
@@ -47,6 +41,7 @@ npx skills add frappe/skills -g --skill technical-writing -a codex claude-code c
 - [meeting-notes](skills/meeting-notes/SKILL.md) — Extract decisions and action items from meetings.
 - [professional-communication](skills/professional-communication/SKILL.md) — Adapt a message to its audience.
 - [stakeholder-alignment](skills/stakeholder-alignment/SKILL.md) — Clarify priorities and surface disagreements.
+- [technical-writing](skills/technical-writing/SKILL.md) — Write and review READMEs, API references, and runbooks.
 
 ## Credits
 
