@@ -1,0 +1,5 @@
+skills/** -text
+licenses/** -text
+*.md text eol=lf
+skills/**/*.md -text
+licenses/**/*.md -text
