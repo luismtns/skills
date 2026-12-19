@@ -1,6 +1,6 @@
 # Agent skills
 
-A collection of 13 third-party agent skills for engineering, design, security,
+A collection of 14 third-party agent skills for engineering, design, security,
 analytics, and communication.
 
 ## Install
@@ -19,7 +19,7 @@ To install one skill, pass its name with `--skill`. This example installs
 npx skills add luismtns/skills --skill docs-writer
 ```
 
-To copy all 13 skills into the global skill directories for Codex, Claude Code,
+To copy all 14 skills into the global skill directories for Codex, Claude Code,
 and Cursor without prompts, run the following command.
 
 ```sh
@@ -64,6 +64,7 @@ Open a skill's `SKILL.md` to see what it does and when to use it.
 
 Find skills, reproduce browser workflows, and improve interfaces.
 
+- [code-review](skills/code-review/SKILL.md). Review a diff against repository standards and the originating specification.
 - [find-skills](skills/find-skills/SKILL.md). Find an existing skill for a task.
 - [playwright-cli](skills/playwright-cli/SKILL.md). Reproduce browser workflows and capture evidence.
 - [impeccable](skills/impeccable/SKILL.md). Refine layout, typography, and interaction design.

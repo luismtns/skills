@@ -4,6 +4,7 @@ Each directory under [skills](skills) is an unmodified snapshot of the linked up
 
 | Skill | Upstream revision | License |
 | --- | --- | --- |
+| [code-review](skills/code-review/SKILL.md) | [mattpocock/skills @ 6634aff3](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/code-review) | [MIT](licenses/code-review/LICENSE) |
 | [docs-writer](skills/docs-writer/SKILL.md) | [google-gemini/gemini-cli @ 220888ac](https://github.com/google-gemini/gemini-cli/tree/220888ac2dfd40733bc51ea6b8550c3a0777673c/.gemini/skills/docs-writer) | [Apache-2.0](licenses/docs-writer/LICENSE) |
 | [find-skills](skills/find-skills/SKILL.md) | [vercel-labs/skills @ 589a5553](https://github.com/vercel-labs/skills/tree/589a5553fa12fdb489a2b551c3a289f4db7ad4c4/skills/find-skills) | [MIT](licenses/find-skills/LICENSE) |
 | [google-analytics-admin-api-basics](skills/google-analytics-admin-api-basics/SKILL.md) | [google/skills @ 8fd36175](https://github.com/google/skills/tree/8fd36175bfda7e4e4f23d5e4d4b1a8d2b8b6755c/skills/analytics/google-analytics-admin-api-basics) | [Apache-2.0](licenses/google-analytics-admin-api-basics/LICENSE) |
