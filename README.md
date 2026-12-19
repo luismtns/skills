@@ -38,10 +38,10 @@ npx skills add luismtns/skills -g --skill '*' -a codex claude-code cursor --copy
 
 ### Communication
 
+- [docs-writer](skills/docs-writer/SKILL.md) — Write, review, and audit Markdown documentation.
 - [meeting-notes](skills/meeting-notes/SKILL.md) — Extract decisions and action items from meetings.
 - [professional-communication](skills/professional-communication/SKILL.md) — Adapt a message to its audience.
 - [stakeholder-alignment](skills/stakeholder-alignment/SKILL.md) — Clarify priorities and surface disagreements.
-- [technical-writing](skills/technical-writing/SKILL.md) — Write and review READMEs, API references, and runbooks.
 
 ## Credits
 
