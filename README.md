@@ -1,6 +1,6 @@
 # Agent skills
 
-A collection of 14 third-party agent skills for engineering, design, security,
+A collection of 16 third-party agent skills for engineering, design, security,
 analytics, and communication.
 
 ## Install
@@ -46,6 +46,7 @@ Find skills, reproduce browser workflows, and improve interfaces.
 
 - [code-review](skills/code-review/SKILL.md). Review a diff against repository standards and the originating specification.
 - [find-skills](skills/find-skills/SKILL.md). Find an existing skill for a task.
+- [grilling](skills/grilling/SKILL.md). Stress-test a plan through rounds of questions and suggested answers.
 - [playwright-cli](skills/playwright-cli/SKILL.md). Reproduce browser workflows and capture evidence.
 - [impeccable](skills/impeccable/SKILL.md). Refine layout, typography, and interaction design.
 - [web-design-guidelines](skills/web-design-guidelines/SKILL.md). Check a UI for accessibility and usability issues.
@@ -70,6 +71,7 @@ Inspect your Analytics setup and query reporting data.
 Write documentation, summarize meetings, and align stakeholders.
 
 - [docs-writer](skills/docs-writer/SKILL.md). Write, review, and audit Markdown documentation.
+- [handoff](skills/handoff/SKILL.md). Summarize the current conversation so another agent can continue the work.
 - [meeting-notes](skills/meeting-notes/SKILL.md). Extract decisions and action items from meetings.
 - [professional-communication](skills/professional-communication/SKILL.md). Adapt a message to its audience.
 - [stakeholder-alignment](skills/stakeholder-alignment/SKILL.md). Clarify priorities and surface disagreements.
