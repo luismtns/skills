@@ -5,56 +5,36 @@ analytics, and communication.
 
 ## Install
 
-Use the [skills.sh CLI](https://www.skills.sh/docs/cli) to choose which skills
-and agents to install for.
+Use the [skills.sh CLI](https://www.skills.sh/docs/cli) to select skills and
+agents.
 
 ```sh
 npx skills add luismtns/skills
 ```
 
-To install one skill, pass its name with `--skill`. This example installs
-`docs-writer`.
-
-```sh
-npx skills add luismtns/skills --skill docs-writer
-```
-
-To copy all 14 skills into the global skill directories for Codex, Claude Code,
-and Cursor without prompts, run the following command.
+Add `--skill docs-writer` to install only `docs-writer`. To copy all skills
+globally for Codex, Claude Code, and Cursor without prompts, run:
 
 ```sh
 npx skills add luismtns/skills -g --skill '*' -a codex claude-code cursor --copy -y
 ```
 
-### Other installation options
+<details>
+<summary>Other installation options</summary>
 
-If you already use OpenSkills, Skillfish, or the Codex skill installer, you can
-install directly from this GitHub repository.
+- **OpenSkills.** Run `npx openskills install luismtns/skills` from your project,
+  then `npx openskills sync` to update `AGENTS.md`.
+  [OpenSkills quick start](https://github.com/numman-ali/openskills#-quick-start)
+- **Skillfish.** Run `npx skillfish add luismtns/skills` to select skills. Add
+  `docs-writer` as the last argument to install only that skill.
+- **Codex.** Use the [Codex skill installer](https://github.com/openai/skills#installing-a-skill)
+  with the URL of the skill you want. For example, paste this into a Codex chat:
 
-**OpenSkills.** Run these commands from your project. The first installs your
-selected skills. The second updates `AGENTS.md` with the skills you choose to
-expose to your agent. See the [OpenSkills quick start](https://github.com/numman-ali/openskills#-quick-start).
+  ```text
+  $skill-installer install https://github.com/luismtns/skills/tree/main/skills/docs-writer
+  ```
 
-```sh
-npx openskills install luismtns/skills
-npx openskills sync
-```
-
-**Skillfish.** Run the first command to choose skills or pass a name to install
-a single skill. Review the target agents and scope during the prompts. See the
-[Skillfish installation examples](https://github.com/knoxgraeme/skillfish#add).
-
-```sh
-npx skillfish add luismtns/skills
-npx skillfish add luismtns/skills docs-writer
-```
-
-**Codex.** Paste this example into a Codex chat to install `docs-writer` with
-the [Codex skill installer](https://github.com/openai/skills#installing-a-skill).
-
-```text
-$skill-installer install https://github.com/luismtns/skills/tree/main/skills/docs-writer
-```
+</details>
 
 ## Skills
 
